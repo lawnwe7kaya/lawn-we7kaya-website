@@ -1,6 +1,6 @@
 {
   "settings": {
-    "discount": 50,
+    "discount": 0,
     "offersBanner": "images/offers-banner.jpg"
   },
   "categories": [
@@ -136,11 +136,11 @@
       "offers": [
         {
           "qty": 2,
-          "price": 150
+          "price": 200
         },
         {
           "qty": 3,
-          "price": 200
+          "price": 250
         }
       ]
     },
@@ -224,7 +224,7 @@
       "offers": [
         {
           "qty": 2,
-          "price": 250
+          "price": 300
         },
         {
           "qty": 3,
@@ -239,7 +239,7 @@
       "name": "كتاب تلوين 50 صفحة",
       "description": "50 صفحة تلوين بصورة طفلك واسمه، غلاف ملون وتجليد سلك.",
       "longDescription": "كتاب تلوين مصمم خصيصًا لطفلك: صورته واسمه على الغلاف وداخل صفحات التلوين، في مشاهد مغامرات تختارها حسب اللي بيحبه.",
-      "price": 400,
+      "price": 350,
       "images": [
         "images/book-50-1.jpg",
         "images/book-50-2.jpg",
@@ -312,7 +312,7 @@
       "offers": [
         {
           "qty": 2,
-          "price": 300
+          "price": 400
         },
         {
           "qty": 3,
